@@ -613,7 +613,7 @@
     <httpcore.version>4.4.13</httpcore.version>
     <!-- Matches the HttpClient 5 artifacts libthrift 0.24 pulls in for THttpClient. -->
     <httpclient5.version>5.2.1</httpclient5.version>
-    <httpcore5.version>5.2</httpcore5.version>
+    <httpcore5.version>5.4.3</httpcore5.version>
     <metrics-core.version>3.2.6</metrics-core.version>
     <!--
       Note that the version of jackson-[annotations,core,databind] must be kept in sync with the
@@ -1247,6 +1247,11 @@
       <dependency>
         <groupId>org.apache.httpcomponents.core5</groupId>
         <artifactId>httpcore5</artifactId>
+        <version>${httpcore5.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents.core5</groupId>
+        <artifactId>httpcore5-h2</artifactId>
         <version>${httpcore5.version}</version>
       </dependency>
       <dependency>
