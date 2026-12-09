@@ -611,8 +611,9 @@
     <disruptor.version>3.4.4</disruptor.version>
     <httpclient.version>4.5.13</httpclient.version>
     <httpcore.version>4.4.13</httpcore.version>
-    <!-- Matches the HttpClient 5 artifacts libthrift 0.24 pulls in for THttpClient. -->
-    <httpclient5.version>5.2.1</httpclient5.version>
+    <!-- libthrift 0.24 declares httpclient5 5.2.1 and httpcore5 5.2. Both are
+         managed here at 5.4.3 so the client and core stay on one line. -->
+    <httpclient5.version>5.4.3</httpclient5.version>
     <httpcore5.version>5.4.3</httpcore5.version>
     <metrics-core.version>3.2.6</metrics-core.version>
     <!--
